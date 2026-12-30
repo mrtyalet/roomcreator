@@ -14,7 +14,7 @@ namespace roomcreator
 
         public static void newroom()
         {
-            GorillaNetworkJoinTrigger g = PhotonNetworkController.Instance.currentJoinTrigger;
+            GorillaNetworkJoinTrigger = PhotonNetworkController.Instance.currentJoinTrigger;
             RoomConfig roomConfig = new RoomConfig
             {
                 createIfMissing = true,
